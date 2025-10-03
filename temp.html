@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // cannot acess outside the function scope
+        // alert
+        function foo() {
+            alert(blocketText);
+            alert(blockVarText);
+            if (true) {
+                let blockLetText = "block let type";
+                var blockVarText = "block var type";
+            }
+        }
+            foo();
+       
+    </script>
+</body>
+</html>
